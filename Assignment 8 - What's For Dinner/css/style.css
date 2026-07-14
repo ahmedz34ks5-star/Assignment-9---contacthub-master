@@ -1,0 +1,266 @@
+body {
+  background-color: #fffbea;
+  font-family: "Poppins", sans-serif;
+}
+
+/*                                      Navbar                                     */
+
+nav i:hover {
+  color: #fe4228;
+}
+.avatar {
+  width: 35px;
+  height: 35px;
+  box-shadow: 0 0 0 1px #fe4228;
+}
+
+/*                                      Header                                     */
+
+header .fa-bookmark,
+header .fa-share-nodes {
+  color: #fe4228;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: rgb(255, 214, 167, 0.5);
+}
+header .fa-bookmark:hover,
+header .fa-share-nodes:hover {
+  background-color: #ffd6a7;
+}
+.fa-utensils {
+  width: 50px;
+  height: 50px;
+  background-color: #fe4228;
+}
+.card-custom {
+  min-height: 100vh;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.left-img {
+  height: 100%;
+  min-height: 100vh;
+  /* object-fit: cover;
+  object-position: center; */
+  object-fit: fill;
+}
+.badge {
+  font-size: 12px;
+  font-weight: 400;
+}
+.badge-custom {
+  height: 100%;
+  background: #d4f5e9;
+  color: green;
+  margin-right: 5px;
+}
+
+/*                              Navs and Tabs                                           */
+
+.nav-link {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.nav-item .navlink {
+  color: gray !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+}
+
+.nav-item .navlink:hover {
+  color: black !important;
+}
+
+.nav-item .navlink:focus,
+.nav-item .navlink.active {
+  color: #fe4228 !important;
+  border-bottom: 2px solid #fe4228;
+}
+#ingredients,
+#instructions,
+#nutrition,
+#ChefTips {
+  font-size: 15px;
+  padding: 10px 30px;
+  border-radius: 20px;
+  background-color: #fffbea;
+  overflow-y: auto;
+}
+#ChefTips {
+  background-color: #fff;
+}
+li {
+  line-height: 45px;
+}
+#instructions li {
+  line-height: 80px;
+}
+#ChefTips li {
+  padding: 15px 10px;
+  background-color: #fffbeb;
+  border-radius: 20px;
+  box-shadow: -6px 0 0 #ffb900;
+  margin-bottom: 20px;
+}
+#ingredients {
+  height: 400px;
+  overflow-y: auto;
+}
+ol {
+  list-style: none;
+  counter-reset: item;
+}
+
+ol li {
+  counter-increment: item;
+  margin: 0;
+}
+
+ol li::before {
+  content: counter(item);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background-color: #e17100;
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  margin-right: 10px;
+}
+#instructions li::before {
+  content: counter(item);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background-color: #ff6900;
+  color: white;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+#ChefTips li::before {
+  content: "✓";
+  color: white;
+}
+
+.col-md-5 {
+  position: relative !important;
+}
+.top {
+  background-color: white;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+.bottom {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 20px;
+  width: 85%;
+  background-color: #fff;
+}
+.fa-burn {
+  color: red;
+}
+.fa-clock {
+  color: orangered;
+}
+.fa-users {
+  color: blue;
+}
+.fa-cube {
+  color: rgb(255, 0, 85);
+  background-color: pink;
+}
+
+/* --------------هنظبط طول ال ingredients ونظبط لونها--------------------- */
+
+#ingredients {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+#ingredients::-webkit-scrollbar,
+.card-custom::-webkit-scrollbar {
+  width: 6px;
+}
+
+#ingredients::-webkit-scrollbar-track,
+.card-custom::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+#ingredients::-webkit-scrollbar-thumb,
+.card-custom::-webkit-scrollbar-thumb {
+  background: pink;
+  border-radius: 20px;
+}
+#ingredients::-webkit-scrollbar-thumb:hover,
+.card-custom::-webkit-scrollbar-thumb:hover {
+  background: #b46655;
+}
+#d-block {
+  margin-top: 20px;
+  background-color: #fef2f2;
+  padding: 12px;
+  border-radius: 20px;
+}
+#Extended {
+  font-size: 16px;
+  color: #9f0712;
+}
+#accordingly {
+  font-size: 13px;
+  color: red;
+}
+/*                                        Warring massage                              */
+#warning {
+  padding: 10px 8px;
+  background-color: #fef2f2;
+  box-shadow: -5px 0 0 red;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+#warning h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+#warning h6 {
+  font-size: 14px;
+  font-weight: 400;
+  color: oklch(0.577 0.245 27.325);
+}
+#warning i {
+  font-size: 20px;
+  color: red;
+}
+/*                                    Button style                                    */
+.btn-choose {
+  background: linear-gradient(to right, rgb(255, 30, 0), #fe4228);
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 10px;
+  padding: 10px 20px;
+  transition: all 0.1s;
+}
+
+.btn-choose:hover {
+  color: white;
+  font-weight: 600;
+  transform: scale(1.1, 1);
+  background: linear-gradient(to right, rgb(255, 25, 0), #d9250d);
+}
